@@ -1,6 +1,3 @@
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-
-Henry Kenlay "Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering"
+| Date | Presenter | Paper | Link |
+| --- | --- | --- | --- |
+| git status | Henry Kenlay | Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering | https://arxiv.org/abs/1606.09375
