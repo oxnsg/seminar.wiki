@@ -1,3 +1,7 @@
+Time: Thursdays 11am<br/>
+Place: 2nd Floor Meeting Room, Eagle House<br/>
+Organiser: Xiaowen
+
 | Date | Speaker | Paper | Link |
 | --- | --- | --- | --- |
 | 30/05/2019 | Stacy | Machine Learning with Brain Graphs | https://miplab.epfl.ch/pub/richiardi1301.pdf |
