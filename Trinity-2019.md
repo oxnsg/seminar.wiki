@@ -5,4 +5,4 @@
 | 04/07/2019 | Yin | Online Prediction of Switching Graph Labelings with Cluster Specialists | https://arxiv.org/abs/1806.06439 |
 | 04/07/2019 | Stacy | Fully Decentralized Joint Learning of Personalized Models and Collaboration Graphs | https://arxiv.org/abs/1901.08460 |
 | 01/08/2019 | Stacy | Constructing Networks by Filtering Correlation Matrices: A Null Model Approach | https://arxiv.org/abs/1903.10805 |
-| 08/08/2019 | Yin | Matrix Computations for Discovering Network Structures |  |
+| 08/08/2019 | Yin | Matrix Computations for Discovering Network Structures | https://www.nottingham.ac.uk/conference/fac-sci/maths-sci/threshold-networks/ |
