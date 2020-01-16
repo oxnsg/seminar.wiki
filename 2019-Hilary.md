@@ -1,3 +1,7 @@
+Time: Thursdays 11am
+Place: 2nd Floor Meeting Room, Eagle House
+Organiser: Xiaowen
+
 | Date | Speaker | Paper | Link |
 | --- | --- | --- | --- |
 | 24/01/2019 | Henry | Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering | https://arxiv.org/abs/1606.09375 |
