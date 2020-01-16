@@ -1,3 +1,5 @@
+Time: Thursdays 11am<br/>
+Place: 2nd Floor Meeting Room, Eagle House<br/>
 Organiser: Henry
 
 | Date | Speaker | Paper | Link |
