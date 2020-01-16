@@ -1,4 +1,4 @@
-Organiser: Henry Kenlay
+Organiser: Henry
 
 | Date | Speaker | Paper | Link |
 | --- | --- | --- | --- |
