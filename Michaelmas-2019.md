@@ -1,3 +1,4 @@
+Organizer: Henry Kenlay
 | Date | Speaker | Paper | Link |
 | --- | --- | --- | --- |
 | 22/08/2019<br/> 05/09/2019 | Henry | How Powerful are Graph Neural Networks | https://arxiv.org/abs/1810.00826 |
