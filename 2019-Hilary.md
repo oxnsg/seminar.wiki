@@ -1,5 +1,5 @@
-Time: Thursdays 11am
-Place: 2nd Floor Meeting Room, Eagle House
+Time: Thursdays 11am<br/>
+Place: 2nd Floor Meeting Room, Eagle House<br/>
 Organiser: Xiaowen
 
 | Date | Speaker | Paper | Link |
