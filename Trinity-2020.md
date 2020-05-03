@@ -1,5 +1,6 @@
 Time: Thursdays 11am<br/>
 Place: Microsoft Teams<br/>
+Organiser: Xiaowen
 
 | Date | Speaker | Paper | Link |
 | --- | --- | --- | --- |
