@@ -1,4 +1,6 @@
 # 2019/2020
+[Trinity 2020](Trinity-2020)
+
 [Hilary 2020](Hilary-2020)
 
 [Michaelmas 2019](Michaelmas-2019)
