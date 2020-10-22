@@ -4,5 +4,5 @@ Organiser: Yin
 
 | Date | Speaker | Paper | Link |
 | --- | --- | --- | --- |
-| 15/10/2020 | Bill |  |  |
+| 15/10/2020 | Bill | Predicting neighbourhood economic development with mobility data in New York City (MSc thesis) | https://1drv.ms/p/s!Asajl4EFdQsrjJN4j7Wf4PU0kCZx4Q?e=sD2hAr |
 | 22/10/2020 | Xingchen | Neural Architecture Search using Bayesian Optimisation with Weisfeiler-Lehman Kernel | https://arxiv.org/pdf/2006.07556.pdf
