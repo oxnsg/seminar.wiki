@@ -11,4 +11,4 @@ Organiser: Yin
 | 12/11/2020 |  |  |  |
 | 19/11/2020 | Xiaowen | A Kernel of Truth: Determining Rumor Veracity on Twitter by Diffusion Pattern Alone | https://dl.acm.org/doi/abs/10.1145/3366423.3380180 |
 | 26/11/2020 |  |  |  |
-| 03/12/2020 |  |  |  |
+| 03/12/2020 | Henry |  |  |
