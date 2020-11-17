@@ -9,6 +9,6 @@ Organiser: Yin
 | 29/10/2020 | Yin | Transductive Gaussian Processes with Applications to Object Pose Estimation | https://ieeexplore.ieee.org/document/8130847 |
 | 05/11/2020 | Alan | Dimensionality Reduction for Supervised Learning with Reproducing Kernel Hilbert Spaces | https://www.jmlr.org/papers/volume5/fukumizu04a/fukumizu04a.pdf |
 | 12/11/2020 | no seminar |  |  |
-| 19/11/2020 |  |  |  |
+| 19/11/2020 | Deborah | Graph Neural Tangent Kernel: Fusing Graph Neural Networks with Graph Kernels | https://arxiv.org/abs/1905.13192 |
 | 26/11/2020 |  |  |  |
 | 03/12/2020 | Henry |  |  |
