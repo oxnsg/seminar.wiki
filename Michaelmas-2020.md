@@ -10,5 +10,5 @@ Organiser: Yin
 | 05/11/2020 | Alan | Dimensionality Reduction for Supervised Learning with Reproducing Kernel Hilbert Spaces | https://www.jmlr.org/papers/volume5/fukumizu04a/fukumizu04a.pdf |
 | 12/11/2020 | no seminar |  |  |
 | 19/11/2020 | Deborah | Graph Neural Tangent Kernel: Fusing Graph Neural Networks with Graph Kernels | https://arxiv.org/abs/1905.13192 |
-| 26/11/2020 |  |  |  |
+| 26/11/2020 | Xiaowen | A Kernel of Truth: Determining Rumor Veracity on Twitter by Diffusion Pattern Alone | https://dl.acm.org/doi/abs/10.1145/3366423.3380180 |
 | 03/12/2020 | Henry |  |  |
