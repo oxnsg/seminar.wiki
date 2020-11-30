@@ -11,4 +11,4 @@ Organiser: Yin
 | 12/11/2020 | no seminar |  |  |
 | 19/11/2020 | Deborah | Graph Neural Tangent Kernel: Fusing Graph Neural Networks with Graph Kernels | https://arxiv.org/abs/1905.13192 |
 | 26/11/2020 | Xiaowen | A Kernel of Truth: Determining Rumor Veracity on Twitter by Diffusion Pattern Alone | https://dl.acm.org/doi/abs/10.1145/3366423.3380180 |
-| 03/12/2020 | Henry |  | (will be held at 3 pm) | 
+| 03/12/2020 | Henry | Temporal Graph Networks for Deep Learning On Dynamic Graphs | https://arxiv.org/pdf/2006.10637.pdf (**will be held at 3 pm**) | 
