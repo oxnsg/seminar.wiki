@@ -1,4 +1,4 @@
-Time: Thursdays 11pm<br/>
+Time: Thursdays 11am<br/>
 Place: Microsoft Teams<br/>
 Organiser: Henry & Deborah
 
