@@ -9,7 +9,7 @@ Organiser: Henry & Deborah
 | 04/02/2021 | | | |
 | 11/02/2021 | | AAAI Discussion | https://deep-learning-graphs.bitbucket.io/dlg-aaai21/ <br> https://sites.google.com/view/gclr2021/ |
 | 18/02/2021 | | | |
-| 25/02/2021 | Stacy | TBA | |
-| 04/03/2021 | | | |
+| 25/02/2021 | Stacy | Graph Cross Networks with Vertex Infomax Pooling | https://papers.nips.cc/paper/2020/file/a26398dca6f47b49876cbaffbc9954f9-Paper.pdf |
+| 04/03/2021 | Henry | TBA | |
 | 11/03/2021 | Patrick | TBA | |
 | 18/03/2020 | | | |
