@@ -6,9 +6,9 @@ Organiser: Henry & Deborah
 | --- | --- | --- | --- |
 | 21/01/2021 | Yin | A network theory analysis of football strategies | https://arxiv.org/abs/1206.6904 |
 | 28/01/2021 | Deborah | Hyperbolic Graph Neural Networks | https://arxiv.org/abs/1910.12892 <br> https://arxiv.org/abs/1910.12933 <br> https://hpi.de/friedrich/research/hyperbolic-networks.html |
-| 04/02/2021 | | | |
+| 04/02/2021 | ICML deadline | | |
 | 11/02/2021 | | AAAI Discussion | https://deep-learning-graphs.bitbucket.io/dlg-aaai21/ <br> https://sites.google.com/view/gclr2021/ |
-| 18/02/2021 | | | |
+| 18/02/2021 | no seminar | | |
 | 25/02/2021 | Stacy | Graph Cross Networks with Vertex Infomax Pooling | https://papers.nips.cc/paper/2020/file/a26398dca6f47b49876cbaffbc9954f9-Paper.pdf |
 | 04/03/2021 | Henry | TBA | |
 | 11/03/2021 | Patrick | TBA | |
