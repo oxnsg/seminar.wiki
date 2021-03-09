@@ -11,5 +11,5 @@ Organiser: Henry & Deborah
 | 18/02/2021 | No seminar | | |
 | 25/02/2021 | Stacy | Graph Cross Networks with Vertex Infomax Pooling | https://papers.nips.cc/paper/2020/file/a26398dca6f47b49876cbaffbc9954f9-Paper.pdf |
 | 04/03/2021 **(10am)** | Henry | Beyond Homophily in Graph Neural Networks | https://arxiv.org/pdf/2006.11468.pdf <br> https://arxiv.org/pdf/2102.06462.pdf <br> https://graphml.substack.com/p/gml-newsletter-homophily-heterophily |
-| 11/03/2021 | Patrick | TBA | |
-| 18/03/2020 | | | |
+| 11/03/2021 **(1pm)** | Patrick | TBA | |
+| 18/03/2020 **(1pm)** | Vitaly | The Role of Morphology in Graph-Based Incompatible Control | https://arxiv.org/abs/2010.01856 |
