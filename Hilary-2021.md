@@ -13,4 +13,4 @@ Organiser: Henry & Deborah
 | 04/03/2021 **(10am)** | Henry | Beyond Homophily in Graph Neural Networks | https://arxiv.org/pdf/2006.11468.pdf <br> https://arxiv.org/pdf/2102.06462.pdf <br> https://graphml.substack.com/p/gml-newsletter-homophily-heterophily |
 | 11/03/2021 **(1pm)** | Patrick | Neural Differential Equations in Machine Learning | [slides](https://www.dropbox.com/s/972eq9obhn9xur4/_Presentation__NDEs___OMI.pdf?dl=0) |
 | 18/03/2021 **(1pm)** | Vitaly | The Role of Morphology in Graph-Based Incompatible Control | https://arxiv.org/abs/2010.01856 |
-| 15/04/2021  | Valentina and Bill | Graph Attention Networks and Transformers |  |
+| 15/04/2021  | Valentina and Bill | Graph Attention Networks and Transformers | https://arxiv.org/abs/1710.10903 |
