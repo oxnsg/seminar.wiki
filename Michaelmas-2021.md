@@ -3,7 +3,7 @@ Place: Microsoft Teams<br/>
 
 | Date | Speaker | Paper | Link |
 | --- | --- | --- | --- |
-| 14/10/2021 | Xiaowen | Research overview |  |
+| 14/10/2021 | Xiaowen | Research overview | [[slides]](https://www.dropbox.com/s/s0kj8gycfmx5br1/GraphML.pdf?dl=0) |
 | 21/10/2021 | Won Kyung |  |  |
 | 28/10/2021 |  |  |  |
 | 04/11/2021 | Speaker |  |  |
