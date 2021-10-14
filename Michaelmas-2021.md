@@ -6,7 +6,7 @@ Place: Microsoft Teams<br/>
 | 14/10/2021 | Xiaowen | Research overview | [[slides]](https://www.dropbox.com/s/s0kj8gycfmx5br1/GraphML.pdf?dl=0) |
 | 21/10/2021 | Won Kyung |  |  |
 | 28/10/2021 |  |  |  |
-| 04/11/2021 | Speaker |  |  |
+| 04/11/2021 | |  |  |
 | 11/11/2021 |  |  |  |
 | 18/11/2021 | Xingyue (Stacy) Pu | something about graph learning (to be confirmed)  |  |
 | 25/11/2021 |  |  |  |
