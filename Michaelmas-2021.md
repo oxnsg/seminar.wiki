@@ -9,5 +9,5 @@ Place: Microsoft Teams<br/>
 | 04/11/2021 |  |  |  |
 | 11/11/2021 |  |  |  |
 | 18/11/2021 | Xingyue (Stacy) Pu | something about graph learning (to be confirmed)  |  |
-| 25/11/2021 |  |  |  |
+| 25/11/2021 |Dragos Gorduza  | Something about Knowledge graph representation and learning for finance |  |
 | 02/12/2021 |  |  |  |
