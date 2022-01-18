@@ -10,4 +10,4 @@ Place: Microsoft Teams<br/>
 | 11/11/2021 | Felix Opolka | Graph Convolutional Gaussian Processes For Link Prediction | https://arxiv.org/abs/2002.04337 |
 | 18/11/2021 | Xingchen Wan | Adversarial Attacks on Graph Classification via Bayesian Optimisation | https://arxiv.org/abs/2111.02842 |
 | 25/11/2021 |Dragos Gorduza  | Something about Knowledge graph representation and learning for finance |  |
-| 02/12/2021 | Xingyue (Stacy) Pu | something about graph learning (to be confirmed) |  |
+| 02/12/2021 | Xingyue (Stacy) Pu | Something about graph learning (to be confirmed) |  |
