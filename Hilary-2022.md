@@ -12,4 +12,5 @@ Place: Microsoft Teams<br/>
 | 24/02/2022 | Emanuele Rossi (Twitter & Imperial College London) | On the Unreasonable Effectiveness of Feature propagation in Learning on Graphs with Missing Node Features | https://arxiv.org/abs/2111.12128 |
 | 03/03/2022 | no seminar |  |  |
 | 10/03/2022 | no seminar |  |  |
-| 17/03/2022 | Deborah |  |  |
+| 17/03/2022 | no seminar |  |  |
+| 24/03/2022 | Deborah |  |  |
