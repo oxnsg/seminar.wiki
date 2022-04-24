@@ -13,4 +13,4 @@ Place: Microsoft Teams<br/>
 | 03/03/2022 | no seminar |  |  |
 | 10/03/2022 | no seminar |  |  |
 | 17/03/2022 | no seminar |  |  |
-| 24/03/2022 | Deborah |  |  |
+| 24/03/2022 | Deborah | Network change-point detection with graph similarity learning | https://arxiv.org/abs/2203.15470 |
