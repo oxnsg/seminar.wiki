@@ -1,4 +1,6 @@
 # 2021/2022
+[Trinity 2022](Trinity-2022)
+
 [Hilary 2022](Hilary-2022)
 
 [Michaelmas 2021](Michaelmas-2021)
