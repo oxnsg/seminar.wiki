@@ -5,6 +5,6 @@ Place: Microsoft Teams<br/>
 | --- | --- | --- | --- |
 | 21/04/2022 |  | Group catch up |  |
 | 05/05/2022 |  | ICLR reflection |  |
-| 19/05/2022 |  | Group catch up |  |
+| 19/05/2022 |  |  |  |
 | 02/06/2022 |  |  |  |
 | 16/06/2022 |  |  |  |
