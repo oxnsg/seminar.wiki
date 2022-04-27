@@ -6,5 +6,5 @@ Place: Microsoft Teams<br/>
 | 21/04/2022 |  | Group catch up |  |
 | 05/05/2022 |  | ICLR reflection |  |
 | 19/05/2022 | Clément Vignac | [‪‬Top-N: Equivariant set and graph generation without exchangeability]<br/> [Equivariant diffusion for molecule generation in 3D] | https://arxiv.org/abs/2110.02096<br/> https://arxiv.org/abs/2203.17003 |
-| 02/06/2022 |  |  |  |
+| 02/06/2022 |  | Spring Bank Holiday |  |
 | 16/06/2022 | Mitch Roddenberry (Rice) |  |  |
