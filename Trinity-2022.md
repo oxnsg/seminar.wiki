@@ -7,4 +7,4 @@ Place: Microsoft Teams<br/>
 | 05/05/2022 |  | ICLR reflection |  |
 | 19/05/2022 | Clément Vignac | [‪‬Top-N: Equivariant set and graph generation without exchangeability]<br/> [Equivariant diffusion for molecule generation in 3D] | https://arxiv.org/abs/2110.02096<br/> https://arxiv.org/abs/2203.17003 |
 | 02/06/2022 |  |  |  |
-| 16/06/2022 | Mitch Roddenberry (Rice) | On Local Distributions in Graph Signal Processing | https://arxiv.org/abs/2202.10649 |
+| 16/06/2022 (3pm) | Mitch Roddenberry (Rice) | On Local Distributions in Graph Signal Processing | https://arxiv.org/abs/2202.10649 |
