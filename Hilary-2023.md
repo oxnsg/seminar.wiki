@@ -3,8 +3,8 @@ Place: Eagle House Lecture Theatre & Microsoft Teams<br/>
 
 | Date | Speaker | Paper | Link |
 | --- | --- | --- | --- |
-| 19/01/2023 | |  |  |
+| 19/01/2023 | Keyue Jiang |  |  |
 | 02/02/2023 | |  |  |
-| 16/02/2023 | |  |  |
+| 16/02/2023 | Yixuan He | MSGNN: A Spectral Graph Neural Network Based on a Novel Magnetic Signed Laplacian | https://arxiv.org/abs/2209.00546 |
 | 02/03/2023 | |  |  |
 | 16/03/2023 | |  |  |
