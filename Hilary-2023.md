@@ -6,5 +6,5 @@ Place: Eagle House Lecture Theatre & Microsoft Teams<br/>
 | 19/01/2023 | Keyue Jiang | Link Prediction in Knowledge Graphs |  |
 | 02/02/2023 | Alvaro Arroyo |  |  |
 | 16/02/2023 | Yixuan He | MSGNN: A Spectral Graph Neural Network Based on a Novel Magnetic Signed Laplacian | https://arxiv.org/abs/2209.00546 |
-| 02/03/2023 | |  |  |
+| 02/03/2023 | Federico Barbero |  |  |
 | 16/03/2023 | |  |  |
