@@ -5,6 +5,6 @@ Place: Eagle House Lecture Theatre & Microsoft Teams<br/>
 | --- | --- | --- | --- |
 | 19/01/2023 | Keyue Jiang (UCL) | Link Prediction in Knowledge Graphs | [[slides]](https://www.dropbox.com/s/milrbfom31nss0j/thesis_talk_202301.pptx?dl=0) |
 | 02/02/2023 | Alvaro | Manifold Inference using Bayesian Optimization over Discrete Hausdorff-Informed Search Spaces | [[slides]](https://www.dropbox.com/s/yaqq2unt4p1le1o/BO_for_Latent_Graph_Inference_Presentation%20%281%29.pdf?dl=0) |
-| 16/02/2023 | Yixuan He (Stats) | MSGNN: A Spectral Graph Neural Network Based on a Novel Magnetic Signed Laplacian | https://arxiv.org/abs/2209.00546 |
+| 16/02/2023 (4pm) | Yixuan He (Stats) | MSGNN: A Spectral Graph Neural Network Based on a Novel Magnetic Signed Laplacian | https://arxiv.org/abs/2209.00546 |
 | 02/03/2023 | Federico Barbero (CS) |  |  |
 | 16/03/2023 | |  |  |
