@@ -8,3 +8,4 @@ Place: Eagle House Lecture Theatre & Microsoft Teams<br/>
 | 16/02/2023 (4pm) | Yixuan He (Stats) | MSGNN: A Spectral Graph Neural Network Based on a Novel Magnetic Signed Laplacian | https://arxiv.org/abs/2209.00546 |
 | 02/03/2023 | no meeting |  |  |
 | 16/03/2023 | Federico Barbero (CS) |  |  |
+| 30/03/2023 |  |  |  |
