@@ -8,4 +8,4 @@ Place: Eagle House Lecture Theatre & Microsoft Teams<br/>
 | 16/02/2023 (4pm) | Yixuan He (Stats) | MSGNN: A Spectral Graph Neural Network Based on a Novel Magnetic Signed Laplacian | https://arxiv.org/abs/2209.00546 [[slides]](https://www.dropbox.com/s/z497gv8wnqf28vs/MSGNN_Long_Talk.pdf?dl=0) |
 | 02/03/2023 | no seminar |  |  |
 | 16/03/2023 | Federico Barbero (CS) | Over-squashing in Message Passing Neural Networks | https://arxiv.org/abs/2302.02941 [[slides]](https://www.dropbox.com/s/wt1dkm6ngglgwr3/over_squashing_presentation.pdf?dl=0) |
-| 30/03/2023 | Shazia Babul (Maths) |  |  |
+| 30/03/2023 | Shazia Babul (Maths) | SHEEP: Signed Hamiltonian Eigenvector Embedding for Proximity | https://arxiv.org/abs/2302.07129 [[slides]](https://www.dropbox.com/s/evhnfmjvsmb15ax/SHEEP_Slide_PDF.pdf?dl=0) |
