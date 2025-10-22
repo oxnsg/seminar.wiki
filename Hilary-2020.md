@@ -12,3 +12,4 @@ Organiser: Alan
 | 27/02/2020 | Stacy | Large-Scale Graph Learning via Bootstrap Aggregation |  |
 | 12/03/2020 | Deborah | Localized Flow-Based Clustering in Hypergraphs | https://arxiv.org/abs/2002.09441 |
 | 09/04/2020 | Deborah | Epidemic modelling using stochastic point processes | https://arxiv.org/abs/1711.01679<br/> https://hal.archives-ouvertes.fr/hal-02510642/document |
+| 16/04/2020 | Stacy | Structured Graph Learning Via Laplacian Spectral Constraints | https://arxiv.org/abs/1909.11594 |
